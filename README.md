@@ -4,6 +4,7 @@ Practice explaining how to diagnose a problem, choose an intervention and verify
 
 | Choose a round | What to practise |
 | --- | --- |
+| [DevSecOps guide](devsecops/README.md) | Six chapters, a Kubernetes manifest and a release policy drill |
 | [Linux, Docker and Kubernetes](topics/operations.md) | Distinguish a bad rollout from a routing or capacity problem |
 | [Cloud, delivery and security](topics/cloud-delivery.md) | Explain change control, AWS, Terraform, CI/CD and rollback |
 | [AI infrastructure and data](topics/ai-data.md) | Diagnose inference, retrieval, Airflow and database incidents |
